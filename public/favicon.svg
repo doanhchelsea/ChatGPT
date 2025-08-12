@@ -1,0 +1,16 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="32" height="32" rx="6" fill="#10a37f"/>
+  
+  <!-- Metfone Logo - "M" with phone elements -->
+  <path d="M6 8V24H10L12 18L14 24H18V8H16V20L14 14L12 20L10 14L8 20V8H6Z" fill="white"/>
+  
+  <!-- Phone icon element -->
+  <path d="M20 10C20 9.44772 20.4477 9 21 9H25C25.5523 9 26 9.44772 26 10V22C26 22.5523 25.5523 23 25 23H21C20.4477 23 20 22.5523 20 22V10Z" fill="white" opacity="0.9"/>
+  
+  <!-- Phone screen -->
+  <rect x="21" y="11" width="4" height="10" rx="1" fill="#10a37f"/>
+  
+  <!-- Phone button -->
+  <circle cx="23" cy="22" r="1" fill="white"/>
+</svg> 
